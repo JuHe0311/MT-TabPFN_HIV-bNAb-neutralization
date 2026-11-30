@@ -1,0 +1,74 @@
+# Output of analysis/wilcoxon_gnl_comparison.py
+# Regenerate with:
+#
+#   python analysis/wilcoxon_gnl_comparison.py \
+#       --tabpfn results/MT-class-lj-GNL_folds-patch_task_column-include_Split_accessory.csv \
+#       --data-file data/catnap2021_glyco_data.parquet \
+#       --gnl-table baselines/gnl_shimagaki/results/fig6_performance_2021.csv \
+#       --classes-file data/catnap2021_glyco_data_classes.py \
+#       --out-csv analysis/gnl_comparison_per_bnab.csv
+#
+
+TabPFN   : results/MT-class-lj-GNL_folds-patch_task_column-include_Split_accessory.csv
+GNL      : published table baselines/gnl_shimagaki/results/fig6_performance_2021.csv
+labels   : data/catnap2021_glyco_data.parquet (phenotype)
+excluded : ['DH270.1', 'VRC13']  (no value for one of the two methods)
+
+==================================================================
+PAIRED WILCOXON SIGNED-RANK -- per-bnAb fold-mean ROC-AUC
+==================================================================
+  n (paired bnAbs)        30
+  TabPFN-MT higher        29
+  GNL higher        1
+  ties                    0
+  mean GNL AUC      0.820
+  mean TabPFN-MT AUC      0.898
+  mean difference         +0.0777
+  median difference       +0.0654
+  Hodges-Lehmann          +0.0768   95% CI [+0.0577, +0.0955]
+  W (exact)            6
+  p two-sided (exact)  2.608e-08
+
+per epitope class (descriptive -- n is small, these are underpowered)
+  class         n   TabPFN     GNL     medΔ    wins
+  V1_V2         8    0.916   0.800   +0.112    8/8 
+  C3_V3         8    0.928   0.883   +0.039    8/8 
+  CD4bs         9    0.884   0.808   +0.064    9/9 
+  gp120_gp41    4    0.818   0.745   +0.073    3/4 
+  MPER          1    0.955   0.888   +0.067    1/1 
+
+==================================================================
+PER bnAb (sorted by difference)
+==================================================================
+  8ANC195    gp120_gp41     0.933   0.746   +0.187
+  PGT145     V1_V2          0.891   0.710   +0.181
+  VRC26.25   V1_V2          0.960   0.814   +0.147
+  HJ16       CD4bs          0.642   0.510   +0.133
+  VRC-PG04   CD4bs          0.942   0.819   +0.124
+  PGDM1400   V1_V2          0.911   0.791   +0.120
+  VRC26.08   V1_V2          0.977   0.861   +0.117
+  PG16       V1_V2          0.921   0.814   +0.108
+  VRC38.01   V1_V2          0.813   0.711   +0.102
+  PGT135     C3_V3          0.875   0.773   +0.101
+  PG9        V1_V2          0.944   0.843   +0.101
+  3BNC117    CD4bs          0.926   0.828   +0.099
+  PGT151     gp120_gp41     0.885   0.791   +0.094
+  2F5        MPER           0.955   0.888   +0.067
+  b12        CD4bs          0.764   0.697   +0.067
+  VRC-CH31   CD4bs          0.932   0.868   +0.064
+  PGT128     C3_V3          0.913   0.850   +0.063
+  NIH45-46   CD4bs          0.965   0.907   +0.059
+  DH270.6    C3_V3          0.982   0.924   +0.058
+  CH01       V1_V2          0.910   0.854   +0.056
+  VRC34.01   gp120_gp41     0.880   0.829   +0.052
+  VRC07      CD4bs          0.957   0.908   +0.048
+  VRC03      CD4bs          0.885   0.838   +0.047
+  VRC29.03   C3_V3          0.883   0.840   +0.043
+  VRC01      CD4bs          0.938   0.900   +0.038
+  DH270.5    C3_V3          0.987   0.953   +0.035
+  2G12       C3_V3          0.845   0.824   +0.021
+  PGT121     C3_V3          0.947   0.927   +0.021
+  10-1074    C3_V3          0.989   0.971   +0.019
+  35O22      gp120_gp41     0.576   0.616   -0.040
+
+wrote /mnt/user-data/outputs/analysis/gnl_comparison_per_bnab.csv

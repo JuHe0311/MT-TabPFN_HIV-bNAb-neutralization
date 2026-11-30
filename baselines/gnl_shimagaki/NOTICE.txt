@@ -1,0 +1,20 @@
+The Julia files in this directory (01_preprocess.jl, 02_gnl_fold.jl) are
+derivatives of the repository:
+
+    bartonlab/paper-ic50-prediction  (https://github.com/bartonlab/paper-ic50-prediction)
+    Shimagaki, Kher, Lynch & Barton, PLOS Comput. Biol. 22(3):e1014095 (2026)
+
+That repository is distributed under the GNU General Public License (GPL).
+These derived files are therefore governed by the GPL, NOT by the EUPL-1.2
+licence of the surrounding project, and are not relicensed by it. The EUPL-1.2
+Appendix lists the GPL v. 2 and v. 3 among its compatible licences, so the two
+may be distributed together, but the GPL terms continue to apply to these two
+files. See baselines/README.md.
+
+03_auroc.py and run_fig6.sh are original to this project and are covered by the
+project's EUPL-1.2 licence (see the root LICENSE file).
+
+The performance tables in results/ (fig6_performance_2021.csv,
+fig6_performance_2024.csv) are scored by 03_auroc.py from out-of-fold
+predictions produced by the GNL authors' code; the underlying predictions and
+the GNL method are theirs, not ours.

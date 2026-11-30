@@ -1,0 +1,25 @@
+# Core model (Python >= 3.10, CUDA GPU required for training/eval)
+torch>=2.1
+
+# TabPFN. NOTE the two different version numbers: the *package* is at 8.x, and
+# it is what ships the *model* checkpoint called "TabPFN-2.5"
+# (tabpfn-v2.5-classifier-v2.5_default.ckpt). The paper used package 8.0.8.
+#
+# The upper bound is required, not cosmetic: model/patches.py imports private
+# TabPFN internals (tabpfn.preprocessing.datamodel, .pipeline_interface,
+# .pipeline_factory, tabpfn.architectures.shared.attention_gqa_check,
+# .scaled_dot_product_attention, .chunked_evaluate) to inject the task column
+# and the sample-attention bias. Several of those were removed/renamed in the
+# 9.x line, so a newer package breaks the patches with ImportError.
+tabpfn>=8.0.8,<9
+
+numpy
+pandas
+scikit-learn
+scipy                # Wilcoxon signed-rank test in analysis/
+pyarrow              # read/write the .parquet data files
+
+# Visualization
+matplotlib
+
+# The GNL baseline is run in Julia, not Python — see baselines/README.md

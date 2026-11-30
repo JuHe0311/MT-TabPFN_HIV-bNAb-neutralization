@@ -1,0 +1,33 @@
+# The model inputs in data/ ARE committed (parquet + pkl, ~65 MB total), so the
+# repository is self-contained and the figures reproduce from a plain clone.
+# Nothing here excludes them.
+
+# --- recorded activations for the attention figure ---
+# These are gigabytes and are regenerated on demand; see visualization/README.md.
+# This is the one data category that must never be committed.
+embeddings/
+embeddings_*/
+*.pt
+
+# --- environments / installers ---
+Miniforge3-*.sh
+.venv/
+*.egg-info/
+
+# --- python / jupyter cruft ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- cluster logs & scratch ---
+logs/
+*.out
+*.err
+
+# --- editor / OS cruft ---
+.DS_Store
+.Rhistory
+.Rapp.history
+*.swp
+.vscode/
+.idea/
