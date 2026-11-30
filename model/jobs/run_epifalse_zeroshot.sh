@@ -10,7 +10,7 @@
 #SBATCH --mem=64G
 #SBATCH --time=08:00:00                     # <-- per job; adjust once you know a real runtime
 # =============================================================================
-# Zero-shot (leave-one-antibody-out) sweep on CATNAP-2024, full feature space
+# Zero-shot (leave-one-antibody-out) sweep on CATNAP-2022, full feature space
 # (--only-epitopes False).
 # =============================================================================
 

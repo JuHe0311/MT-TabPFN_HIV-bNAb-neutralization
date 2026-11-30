@@ -6,7 +6,7 @@ derived from the public CATNAP database (Los Alamos HIV database).
 
 | File | Size | What it is |
 |------|------|-----------|
-| `lbum_glyco_data.parquet` | 16 MB | CATNAP-2024 (Igiraneza/LBUM) bnAb–virus pairs, alignment-encoded, with fold labels. The **default** `--data_file`. |
+| `lbum_glyco_data.parquet` | 16 MB | CATNAP-2022 (Igiraneza/LBUM) bnAb–virus pairs, alignment-encoded, with fold labels. The **default** `--data_file`. |
 | `lbum_Jaccard_full.pkl` | 23 MB | per-fold Jaccard bnAb-similarity matrices for the above. The **default** `--jaccard_file`. |
 | `catnap2021_glyco_data.parquet` | 9.6 MB | CATNAP-2021 snapshot, used for the GNL comparison (Fig. 3b). |
 | `catnap2021_glyco_data_GNL_folds_Jaccard.pkl` | 16 MB | per-fold Jaccard for the 2021 set on **GNL's** folds. Rebuildable — see below. |
@@ -58,7 +58,7 @@ test information into the attention bias. Keep them paired:
 
 | Split | `--data_file` | `--fold_file` | `--jaccard_file` |
 |-------|---------------|---------------|------------------|
-| CATNAP-2024 LBUM folds (default) | `lbum_glyco_data.parquet` | *(none)* | `lbum_Jaccard_full.pkl` |
+| CATNAP-2022 LBUM folds (default) | `lbum_glyco_data.parquet` | *(none)* | `lbum_Jaccard_full.pkl` |
 | CATNAP-2021, GNL folds | `catnap2021_glyco_data.parquet` | `GNL_folds.csv` | `catnap2021_glyco_data_GNL_folds_Jaccard.pkl` |
 
 ## Rebuilding the GNL-fold Jaccard

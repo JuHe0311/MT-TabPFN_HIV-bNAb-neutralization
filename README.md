@@ -62,7 +62,7 @@ split it was built on):
 
 | Dataset | Folds | Jaccard | Used for |
 |---------|-------|---------|----------|
-| CATNAP-2024 (`lbum_glyco_data.parquet`) | the released folds of Igiraneza et al. (2024) | `lbum_Jaccard_full.pkl` | all tables, Fig. 3a, Fig. 3c (zero-shot), supplement |
+| CATNAP-2022 (`lbum_glyco_data.parquet`) | the released folds of Igiraneza et al. (2024) | `lbum_Jaccard_full.pkl` | all tables, Fig. 3a, Fig. 3c (zero-shot), supplement |
 | CATNAP-2021 (`catnap2021_glyco_data.parquet`) | the folds of **Shimagaki et al. (GNL)**, via `data/GNL_folds.csv` | `catnap2021_glyco_data_GNL_folds_Jaccard.pkl` | **Fig. 3b** — the GNL comparison |
 
 For Fig. 3b both methods are scored on **identical test pairs**, by re-running
@@ -133,7 +133,7 @@ signed-rank *p* = 2.6 × 10⁻⁸. See `analysis/README.md`.
 ## Baselines
 
 - **ENS (LBUM)** — Igiraneza et al. (2024). Not retrained; AUROC values taken
-  from their publication. The CATNAP-2024 cross-validation folds used here are
+  from their publication. The CATNAP-2022 cross-validation folds used here are
   reused from their release.
 - **GNL** — Shimagaki et al. (2026). GNL is a regression model and reports no
   AUROC, so it was rerun from the authors' repository to obtain raw out-of-fold
@@ -163,7 +163,7 @@ licence and remains under its own terms:
 
 - the **CATNAP** data (Los Alamos National Laboratory HIV Databases) from which
   `data/` is derived;
-- the **CATNAP-2024 cross-validation folds** reused from Igiraneza et al. (2024)
+- the **CATNAP-2022 cross-validation folds** reused from Igiraneza et al. (2024)
   for the ENS (LBUM) comparison;
 - the **GNL folds and published performance table** of Shimagaki et al. (2026)
   (`data/GNL_folds.csv`, `baselines/gnl_shimagaki/results/`), and the two

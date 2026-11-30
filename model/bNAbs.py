@@ -23,7 +23,7 @@ grouped_bnAbs_of_interest = {
 }
 grouped_accessory_abs = {'C3_V3': ['PGT130', 'PGT126', '16G6', 'PGDM21', '10-1341', '10-1121', 'BG8', '10-303', 'PCDN-38B', '4139', '3881', 'VRC29.01', '5G2', '4487', '4490', '10A3', 'DH563', 'PGDM11', '4025', 'DH270.IA2', 'CH48', '447-52D', 'DH270.IA3', 'F425', 'DH270.IA1', 'PCDN-33A', 'DH270.4', 'HGN194', '10-847', 'PGT125', '0.5γ', '3904', 'BG18', '3869', '10-1130', '3791', '4508', 'BF520.1', 'DH270.2', 'CH14', '1D9', '4210', 'VRC29.02', 'VRC29.04', 'PGT131', '4022', 'VRC41.02', '10-1146', '2219', '3906', 'PGT137', 'PCDN-38A', '10A37', 'VRC24', 'PGT127', 'AIIMS-P01', 'VRC21.01', '2557', 'VRC21.02', 'DH270.IA4', '10-259', 'PGT136', 'PGT122', 'KD-247', '3074', '1F10', '3694', 'DH270.3', 'PGT124', '3019', '10-996', '2558', 'VRC22.01', '10-410', 'VRC41.01', 'PGDM12', '1-79', 'PGT123', '717G2', '4121', 'BiIA-DG', '2191', '10-1369', 'VRC28.01', 'BiIA-SG'], 'CD4bs': ['8ANC134', 'N49P11', '1NC9', 'B21', 'F105', 'N60P22', 'CH105', 'VRC-CH32', '12A12', 'VRC02', '12A21', 'C8', '3BNC62', 'B9', 'DRVIA6b', 'DRVIA1', 'VRC-CH30', 'CH104', 'CH18', '49G2', '179NC75', '561_02_12', 'DRVIA3', 'IOMA', 'CH27', 'b6', 'VRC06b', '45-46m28', 'CH106', '561_01_55', 'CH235.9', 'JM4', '3BNC55', '561_01_18', 'N49P18.1', 'VRC18', 'NC37', 'VRC06', 'J3', 'CH13', '45-46m2', 'JM2', 'b13', 'JM4-IgG3', 'N60P25.1', 'VRC23b', 'N49P7.2', 'Y498', 'CH17', '3BNC60', 'DRVIA4', '1F7', 'N49P19', 'CH16', 'VRC16', 'VRC27', 'A14', 'D7', 'CH98', 'VRC23', 'CAP257-RH1', '45-46m25', 'A16', 'VRC-PG20', 'CH103', 'VRC-CH33', 'CH45', 'DRVIA7', 'VRC-CH34', 'N6', 'N60P31.1', 'N60P1.1', '15e', 'VRC-PG19', 'N49P9.1', 'CH44', 'N60P2.1', 'N49P7', 'JM4-IgG2b', 'N49P6', 'N49P7.1', '3E3', '45-46m7', 'CH28', 'CH235.12', 'N49P9', 'A12', 'CH235', '1B2530', '8ANC131'], 'MPER': ['DH511.1', 'm66-S31K', 'DH511.6', '10E8v4', 'PGZL1_gVmDmJ', 'Z13e1', 'm66-S28H-G30K', 'LN01', 'PGZL1', 'DH511.11P', '10E8 IgG mutant 3', 'm66-S28H-G30K-S31K', 'm66-G30K', 'm66-Y100eW', '10E8v4-5R-100cF', '10E8 IgG mutant 2', 'DH511.12P', '10E8', 'm66', '10E8 IgG mutant 5', 'DH511.3', 'PGZL1.H4K3', 'DH511.2_K3', '7H6', 'm66.6', 'DH517', 'DH511.2', 'DH511.5', '10E8 IgG mutant 1', 'CH12', 'm66-S28H', 'DH511.4'], 'gp120_gp41': ['PGT157', 'PGT152', 'vFP7.05', 'VRC34.03', 'VRC34YD.02', 'VRC34YD.03', 'vFP20.01', 'VRC34YD.06', 'VRC34.05', '10M6', 'VRC34YD.07', '7K3', '13I10', '4O20', 'VRC34.02', 'PGT153', 'ACS202', 'VRC34.07', '2E7', 'VRC34YD.05', '3BC315', 'VRC34YD.01', 'vFP1.01', 'vFP16.02', 'PGT158', 'HK20', 'vFP5.01', 'VRC34.04', '1E2', 'PGT156', 'VRC34.06', 'vFP7.04', 'VRC34YD.04', '2N5', '10J4', 'PGT155', 'PGT154', '3BC176'], 'V1_V2': ['VRC26.03', 'VRC26.04', 'PCT64-35M', 'PCT64-24F', 'PCT64-24H', 'PCT64-35H', 'PCT64-35G', 'VRC26.16', 'VRC38.11', 'PCT64-24A', 'VRC26.21', 'PCT64-35I', 'VRC26.12', '1393A', '697-D', 'VRC26.11', 'VRC26.02', 'PCT64-18C', 'PGDM1403', 'PCT64-35S', 'PCT64-35N', 'CH02', 'PGDM1404', 'CH03', 'PCT64-35O', 'VRC26.01', 'VRC26.06', 'VRC38.10', 'PGDM1402', 'CH04', 'QA013.4', 'PCT64-35C', 'QA013.32', 'VRC26.13', 'VRC26.14', 'VRC26.28', 'BG1', 'VRC26.15', 'PCT64-18B', 'QA013.19', 'VRC26.29', 'VRC26.09', 'VRC26.20', 'VRC26.30', 'VRC26.32', 'VRC38.12', 'PCT64-35D', 'VRC38.05', 'PGT143', 'QA013.3', 'VRC26.05', 'VRC26.18', 'VRC38.07', 'VRC26.22', 'PGDM1406', 'PCT64-18F', 'PCT64-35E', '1357', '1361', 'VRC38.13', 'VRC26.23', 'PGDM1401', 'VRC26.24', 'QA013.53', 'PGT144', 'VRC38.03', 'PGT141', 'PGT142', 'VRC26.27', 'VRC38.09', 'PCT64-24E', 'PCT64-35B', 'VRC26.07', '830A', 'PCT64-24B', 'PGDM1405', 'VRC26.26', 'VRC26.31', 'VRC38.08', 'VRC26.10', 'VRC38.02', 'VRC38.06', 'VRC38.14', 'VRC26.33', 'PCT64-35F', 'PCT64-24G', 'VRC38.04', 'PCT64-35K', 'PCT64-18D', '2158', 'VRC26.19', 'VRC26.17']}
 accessory_abs = sum(grouped_accessory_abs.values(), [])
-# The dictionaries above are the CATNAP-2024 (LBUM) defaults. For another
+# The dictionaries above are the CATNAP-2022 (LBUM) defaults. For another
 # dataset -- e.g. the CATNAP-2021 snapshot -- pass --classes_file; see below.
 
 epitope_positions = {
@@ -59,7 +59,7 @@ parser.add_argument(
     default=None,
     help="""Optional path to a Python file defining the epitope-binding-class
             dictionaries 'grouped_bnAbs_of_interest' and
-            'grouped_accessory_abs'. By default the CATNAP-2024 (LBUM)
+            'grouped_accessory_abs'. By default the CATNAP-2022 (LBUM)
             dictionaries hardcoded at the top of this script are used.
             Pass e.g. ./data/catnap2021_glyco_data_classes.py for a
             CATNAP-2021 run. The target bnAbs happen to be the same in both;
@@ -179,7 +179,7 @@ parser.add_argument(
 def load_class_dicts(classes_file):
     """
     Read 'grouped_bnAbs_of_interest' and 'grouped_accessory_abs' from an
-    external Python file, replacing the CATNAP-2024 defaults hardcoded above.
+    external Python file, replacing the CATNAP-2022 defaults hardcoded above.
 
     The file is executed, so it may be the same module the preprocessing
     notebook writes (e.g. data/catnap2021_glyco_data_classes.py). It only has
@@ -525,7 +525,7 @@ def st(
 if __name__ == "__main__":
     args = parser.parse_args()
 
-    # Optionally replace the hardcoded CATNAP-2024 class dictionaries. These are
+    # Optionally replace the hardcoded CATNAP-2022 class dictionaries. These are
     # module-level globals read at call time by mt_all/mt_class/st, so rebinding
     # them here is enough -- no other code has to change.
     if args.classes_file is not None:
@@ -533,7 +533,7 @@ if __name__ == "__main__":
         accessory_abs = sum(grouped_accessory_abs.values(), [])
         _classes_src = str(args.classes_file)
     else:
-        _classes_src = "built-in CATNAP-2024 (LBUM) defaults"
+        _classes_src = "built-in CATNAP-2022 (LBUM) defaults"
     print(f"Epitope classes: {_classes_src} "
           f"({len(sum(grouped_bnAbs_of_interest.values(), []))} target, "
           f"{len(accessory_abs)} accessory)")

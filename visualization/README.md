@@ -46,7 +46,7 @@ Three panels, each comparing two methods per bnAb:
 
 | Panel | Compares | Source |
 |-------|----------|--------|
-| CATNAP 2024 | ENS (LBUM) vs TabPFN-MT | published ENS values + our result CSV |
+| CATNAP 2022 | ENS (LBUM) vs TabPFN-MT | published ENS values + our result CSV |
 | CATNAP 2021 | GNL vs TabPFN-MT | GNL baseline table + our 2021 result CSV |
 | Zero-shot (LOAO) | TabPFN-MT vs TabPFN-MT zero-shot | two of our result CSVs |
 

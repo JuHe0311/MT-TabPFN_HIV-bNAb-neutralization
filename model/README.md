@@ -112,7 +112,7 @@ folder moved before the next one. Full recipe in `../visualization/README.md`.
 
 ## Epitope-class dictionaries (`--classes_file`)
 
-`bNAbs.py` hardcodes the **CATNAP-2024 (LBUM)** class dictionaries
+`bNAbs.py` hardcodes the **CATNAP-2022 (LBUM)** class dictionaries
 (`grouped_bnAbs_of_interest`, `grouped_accessory_abs`) near the top, and uses
 them by default. To run on another dataset, point `--classes_file` at a Python
 file that binds those two names:
@@ -131,14 +131,14 @@ The file is executed and must define `grouped_bnAbs_of_interest` and
 recomputed from it. Every run prints which dictionaries are active and how many
 antibodies they hold, so a mix-up is visible in the log.
 
-**When it matters.** The 33 target bnAbs are identical in the 2021 and 2024
+**When it matters.** The 33 target bnAbs are identical in the 2021 and 2022
 dictionaries, so `--classes_file` changes nothing for `--include-accessory
-None`. The accessory panels differ (337 for 2024, 344 for 2021, with all five
+None`. The accessory panels differ (337 for 2022, 344 for 2021, with all five
 classes affected), so for `--include-accessory All` or `Split` the wrong
 dictionary silently trains on a partly wrong accessory panel rather than
 failing. `jobs/run_2021_gnl_folds.sh` passes the flag and preflight-checks the file.
 
 > Earlier versions of this code had the 2021 dictionaries imported at the top of
-> `bNAbs.py`, overriding the 2024 ones, and the job scripts stripped that import
-> with `sed` into a disposable copy for 2024 runs. `--classes_file` replaces all
+> `bNAbs.py`, overriding the 2022 ones, and the job scripts stripped that import
+> with `sed` into a disposable copy for 2022 runs. `--classes_file` replaces all
 > of that; nothing edits `bNAbs.py` any more.

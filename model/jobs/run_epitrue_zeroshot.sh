@@ -10,7 +10,7 @@
 #SBATCH --mem=64G
 #SBATCH --time=08:00:00                     # <-- per job; adjust once you know a real runtime
 # =============================================================================
-# Zero-shot (leave-one-antibody-out) sweep on CATNAP-2024, epitope-restricted feature space
+# Zero-shot (leave-one-antibody-out) sweep on CATNAP-2022, epitope-restricted feature space
 # (--only-epitopes True).
 # The paper's single zero-shot run is task 7 of run_all_paper.sh; this script is
 # the wider sweep around it.
@@ -24,7 +24,7 @@ source ~/miniforge3/etc/profile.d/conda.sh
 conda activate env
 export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 
-# bNAbs.py defaults to the CATNAP-2024 (LBUM) epitope-class dictionaries, which
+# bNAbs.py defaults to the CATNAP-2022 (LBUM) epitope-class dictionaries, which
 # is what this script needs, so no --classes_file is passed.
 
 # --- build the parameter grid ------------------------------------------------

@@ -15,14 +15,14 @@
 #
 #  id  mode     bias acc    epi  data            output CSV                                                            used in
 #  --  -------- ---- -----  ---  --------------  --------------------------------------------------------------------  -----------------------------
-#   0  ST       -    None   no   2024            ST-None.csv                                                           Tab 1-3, suppl "ST"
-#   1  MT-all   N    None   no   2024            MT-all-N-patch_task_column.csv                                        Tab 1, suppl "MT-a"
-#   2  MT-all   N    All    no   2024            MT-all-N-patch_task_column-include_All_accessory.csv                  Tab 1-2, suppl "MT-a+"
-#   3  MT-class N    Split  no   2024            MT-class-N-patch_task_column-include_Split_accessory.csv              Tab 2-3, suppl "MT-c+"; Fig 3c baseline
-#   4  MT-class lu   Split  no   2024            MT-class-lu-patch_task_column-include_Split_accessory.csv             Tab 3, suppl "MT-c+_uni"
-#   5  MT-class lj   Split  no   2024            MT-class-lj-patch_task_column-include_Split_accessory.csv             Tab 3-4, Fig 3a, suppl "MT-c+_jac"
-#   6  MT-class lj   Split  yes  2024            MT-class-lj-patch_task_column-include_Split_accessory-only_epitopes.csv  Tab 4, suppl "MT-c+_jac,ep"
-#   7  MT-class N    Split  no   2024            MT-class-N-patch_task_column-include_Split_accessory-zero_shot.csv    Fig 3c (zero-shot / LOAO)
+#   0  ST       -    None   no   2022            ST-None.csv                                                           Tab 1-3, suppl "ST"
+#   1  MT-all   N    None   no   2022            MT-all-N-patch_task_column.csv                                        Tab 1, suppl "MT-a"
+#   2  MT-all   N    All    no   2022            MT-all-N-patch_task_column-include_All_accessory.csv                  Tab 1-2, suppl "MT-a+"
+#   3  MT-class N    Split  no   2022            MT-class-N-patch_task_column-include_Split_accessory.csv              Tab 2-3, suppl "MT-c+"; Fig 3c baseline
+#   4  MT-class lu   Split  no   2022            MT-class-lu-patch_task_column-include_Split_accessory.csv             Tab 3, suppl "MT-c+_uni"
+#   5  MT-class lj   Split  no   2022            MT-class-lj-patch_task_column-include_Split_accessory.csv             Tab 3-4, Fig 3a, suppl "MT-c+_jac"
+#   6  MT-class lj   Split  yes  2022            MT-class-lj-patch_task_column-include_Split_accessory-only_epitopes.csv  Tab 4, suppl "MT-c+_jac,ep"
+#   7  MT-class N    Split  no   2022            MT-class-N-patch_task_column-include_Split_accessory-zero_shot.csv    Fig 3c (zero-shot / LOAO)
 #   8  MT-class lj   Split  no   2021/GNL folds  MT-class-lj-GNL_folds-patch_task_column-include_Split_accessory.csv   Fig 3b (GNL comparison)
 #
 # All tables (ROC-AUC and average precision) derive from these CSVs -- each
@@ -48,8 +48,8 @@
 # task 5. 
 #
 # ----------------------------------------------------------------------------
-# EPITOPE-CLASS DICTIONARIES (2024 vs 2021)
-# bNAbs.py defaults to the CATNAP-2024 (LBUM) class dictionaries. The 2021 task
+# EPITOPE-CLASS DICTIONARIES (2022 vs 2021)
+# bNAbs.py defaults to the CATNAP-2022 (LBUM) class dictionaries. The 2021 task
 # passes --classes_file ./data/catnap2021_glyco_data_classes.py to override them.
 # The target bnAbs are the same in both; the accessory panels differ (337 vs 344),
 # which matters because every task here uses --include-accessory All or Split.
@@ -74,17 +74,17 @@ conda activate env
 export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 
 # --- data files -------------------------------------------------------------
-DATA_2024="./data/lbum_glyco_data.parquet";       JACC_2024="./data/lbum_Jaccard_full.pkl"
+DATA_2022="./data/lbum_glyco_data.parquet";       JACC_2022="./data/lbum_Jaccard_full.pkl"
 DATA_2021="./data/catnap2021_glyco_data.parquet"
 JACC_2021_GNL="./data/catnap2021_glyco_data_GNL_folds_Jaccard.pkl"
 FOLDS_GNL="./data/GNL_folds.csv"
 CLASSES_2021="./data/catnap2021_glyco_data_classes.py"
-COMMON_2024="--data_file ${DATA_2024} --jaccard_file ${JACC_2024}"
+COMMON_2022="--data_file ${DATA_2022} --jaccard_file ${JACC_2022}"
 
 TID="${SLURM_ARRAY_TASK_ID}"
 TAG="${SLURM_ARRAY_JOB_ID:-local}_${TID}"
 
-# bNAbs.py defaults to the CATNAP-2024 (LBUM) epitope-class dictionaries. The
+# bNAbs.py defaults to the CATNAP-2022 (LBUM) epitope-class dictionaries. The
 # 2021 task passes --classes_file to override them; nothing edits bNAbs.py.
 
 echo "===================================================="
@@ -92,24 +92,24 @@ echo "Array task ${TID}   Node: $(hostname)   GPU: ${CUDA_VISIBLE_DEVICES:-unset
 echo "===================================================="
 
 case "${TID}" in
-  0) python bNAbs.py ${COMMON_2024} --mode ST \
+  0) python bNAbs.py ${COMMON_2022} --mode ST \
         --include-accessory None --only-epitopes False ;;
-  1) python bNAbs.py ${COMMON_2024} --mode MT-all --bias-config N \
+  1) python bNAbs.py ${COMMON_2022} --mode MT-all --bias-config N \
         --include-accessory None  --only-epitopes False --patch-task-column True ;;
-  2) python bNAbs.py ${COMMON_2024} --mode MT-all --bias-config N \
+  2) python bNAbs.py ${COMMON_2022} --mode MT-all --bias-config N \
         --include-accessory All   --only-epitopes False --patch-task-column True ;;
-  3) python bNAbs.py ${COMMON_2024} --mode MT-class --bias-config N \
+  3) python bNAbs.py ${COMMON_2022} --mode MT-class --bias-config N \
         --include-accessory Split --only-epitopes False --patch-task-column True ;;
-  4) python bNAbs.py ${COMMON_2024} --mode MT-class --bias-config lu \
+  4) python bNAbs.py ${COMMON_2022} --mode MT-class --bias-config lu \
         --include-accessory Split --only-epitopes False --patch-task-column True ;;
-  5) python bNAbs.py ${COMMON_2024} --mode MT-class --bias-config lj \
+  5) python bNAbs.py ${COMMON_2022} --mode MT-class --bias-config lj \
         --include-accessory Split --only-epitopes False --patch-task-column True ;;
-  6) python bNAbs.py ${COMMON_2024} --mode MT-class --bias-config lj \
+  6) python bNAbs.py ${COMMON_2022} --mode MT-class --bias-config lj \
         --include-accessory Split --only-epitopes True  --patch-task-column True ;;
 
-  7) # zero-shot (LOAO) on CATNAP-2024. --bias-config N is required by bNAbs.py:
+  7) # zero-shot (LOAO) on CATNAP-2022. --bias-config N is required by bNAbs.py:
      # a label-derived bias would leak the held-out bnAb's labels.
-     python bNAbs.py ${COMMON_2024} --mode MT-class --bias-config N \
+     python bNAbs.py ${COMMON_2022} --mode MT-class --bias-config N \
         --include-accessory Split --only-epitopes False --patch-task-column True \
         --zero-shot True ;;
 

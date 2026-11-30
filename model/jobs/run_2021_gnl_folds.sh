@@ -19,7 +19,7 @@
 # GNL folds: it is derived from each fold's training labels, so a Jaccard built
 # on any other split would leak test labels into the attention bias. Rebuild it with preprocessing/make_gnl_folds.py if missing.
 #
-# Settings mirror the main CATNAP-2024 run:
+# Settings mirror the main CATNAP-2022 run:
 #     MODE=MT-class  BIAS=lj  ACCESSORY=Split  PATCH_TASK_COLUMN=True
 # The output CSV carries a "-GNL_folds" tag taken from the fold file's name, so
 # it cannot overwrite a standard-split result.

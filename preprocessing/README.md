@@ -7,7 +7,7 @@ The dataset-building notebook. It:
 - reads the raw CATNAP assay and virus tables (e.g. `data/CATNAP/assay_*.txt`,
   `viruses_*.txt`) and the Env alignments (via `Bio.SeqIO`),
 - encodes each alignment position as a feature and assembles the per-pair
-  tables written as `*.parquet` (the LBUM/CATNAP-2024 set and the CATNAP-2021
+  tables written as `*.parquet` (the LBUM/CATNAP-2022 set and the CATNAP-2021
   set),
 - computes the **Jaccard** bNAb-similarity matrices (saved as the `*_Jaccard.pkl`
   files), including the fold-separated, accessory-aware variant used in training.

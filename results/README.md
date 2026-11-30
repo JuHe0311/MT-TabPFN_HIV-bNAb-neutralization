@@ -39,7 +39,7 @@ class present.
 
 | File | Figure / table |
 |------|----------------|
-| `MT-class-lj-patch_task_column-include_Split_accessory.csv` | Tables 3–4, Fig. 2 panel a (CATNAP-2024) |
+| `MT-class-lj-patch_task_column-include_Split_accessory.csv` | Tables 3–4, Fig. 2 panel a (CATNAP-2022) |
 | `MT-class-lj-GNL_folds-patch_task_column-include_Split_accessory.csv` | Fig. 2 panel b (CATNAP-2021, GNL folds) |
 | `MT-class-N-patch_task_column-include_Split_accessory.csv` | Tables 2–3, Fig. 2 panel c baseline |
 | `MT-class-N-patch_task_column-include_Split_accessory-zero_shot.csv` | Fig. 2 panel c (zero-shot / LOAO) |
